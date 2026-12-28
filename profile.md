@@ -2,10 +2,20 @@
 
 This repo is public, so do not put your phone number, email or home address here.
 
-- Name: Ali Sample
-- City: Islamabad, Pakistan (looking for remote work)
-- Looking for: junior Python or backend developer jobs
-- Skills: Python, SQL, Git, basic FastAPI
-- Projects: a small library API built with FastAPI and SQLite
-- Experience: 6 months of freelance Python scripting
+Name: Minahil Fatima
+City: Kasur, Pakistan (Open to remote work).
+Looking for: Entry-level or internship roles in programming or web development.
+
+## Skills
+- C and C++ basics, including OOP concepts
+- Python basics
+- HTML and CSS basics
+- Still learning all of these, not expert yet, but I understand how they work and I keep practising to improve
+
+## Projects
+- Small practice programs in C++ and Python while learning
+- Basic web pages using HTML and CSS
+
+## Experience
+- No job experience yet. Currently learning programming.
 - Languages: Urdu, English
